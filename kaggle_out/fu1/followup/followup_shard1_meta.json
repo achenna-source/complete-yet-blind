@@ -1,0 +1,436 @@
+{
+ "shard": "1",
+ "pins": {
+  "syft": "v1.57.2",
+  "grype": "v0.122.1",
+  "cve-bin-tool": "3.4"
+ },
+ "databases": {
+  "grype_db_sha256_ok": true,
+  "grype_db": "{\n \"schemaVersion\": \"v6.1.10\",\n \"from\": \"manual import\",\n \"built\": \"2026-11-23T06:28:32Z\",\n \"path\": \"/root/.cache/grype/db/6/vulnerability.db\",\n \"valid\": true\n}\n",
+  "cvebin_init": {
+   "rc": 1,
+   "secs": 3.6,
+   "cve_range_rows": "err: no such table: cve_range",
+   "tail": " \u2502   self.history,                                     \u2502\n\u2502    968 \u2502   \u2502   \u2502   \u2502   \u2502   status=self.status,                               \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\nContentTypeError: 200, message='Attempt to decode JSON with unexpected mimetype:\ntext/html', \nurl='https://nvd.nist.gov/rest/public/dashboard/statistics?reporttype=countsbyst\natus'\n"
+  }
+ },
+ "picks": [
+  {
+   "release": "21.02.7",
+   "target": "ath79/generic",
+   "profile": "alfa-network_pi-wifi4",
+   "image": "openwrt-21.02.7-ath79-generic-alfa-network_pi-wifi4-squashfs-sysupgrade.bin",
+   "sha256": "1c47c6a7fb6c6211bfe09ad6c38b8d3c3227ae65f8014343406c504419e5c810",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ath79/generic/openwrt-21.02.7-ath79-generic-alfa-network_pi-wifi4-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ath79/generic",
+   "profile": "devolo_dvl1200e",
+   "image": "openwrt-21.02.7-ath79-generic-devolo_dvl1200e-squashfs-sysupgrade.bin",
+   "sha256": "e05731da82024d0a00311d904211194a25a635aa7948076820bde6df48d02800",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ath79/generic/openwrt-21.02.7-ath79-generic-devolo_dvl1200e-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ath79/generic",
+   "profile": "samsung_wam250",
+   "image": "openwrt-21.02.7-ath79-generic-samsung_wam250-squashfs-sysupgrade.bin",
+   "sha256": "a102005d1e8d23a3af30b18ffb2a5df8807979031780a88cbce2ff2ae4dadf8a",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ath79/generic/openwrt-21.02.7-ath79-generic-samsung_wam250-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "lantiq/xrx200",
+   "profile": "avm_fritz7360sl",
+   "image": "openwrt-21.02.7-lantiq-xrx200-avm_fritz7360sl-squashfs-sysupgrade.bin",
+   "sha256": "8e34382076ae85644355c5e3d953deb903a321ec5bca814bb844e19f5bdbd026",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/lantiq/xrx200/openwrt-21.02.7-lantiq-xrx200-avm_fritz7360sl-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "lantiq/xrx200",
+   "profile": "buffalo_wbmr-300hpd",
+   "image": "openwrt-21.02.7-lantiq-xrx200-buffalo_wbmr-300hpd-squashfs-sysupgrade.bin",
+   "sha256": "101719eb8bbd501ca5b4e05b01f33b3a3ff155041790b44e2eee274e8b37e056",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/lantiq/xrx200/openwrt-21.02.7-lantiq-xrx200-buffalo_wbmr-300hpd-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "lantiq/xrx200",
+   "profile": "arcadyan_vgv7510kw22-nor",
+   "image": "openwrt-21.02.7-lantiq-xrx200-arcadyan_vgv7510kw22-nor-squashfs-sysupgrade.bin",
+   "sha256": "3764018c533e2129bd5c7f6e11ef80e883d0ab7b3d6d8e76675c9b0278616f17",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/lantiq/xrx200/openwrt-21.02.7-lantiq-xrx200-arcadyan_vgv7510kw22-nor-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ramips/mt7621",
+   "profile": "asus_rt-ac85p",
+   "image": "openwrt-21.02.7-ramips-mt7621-asus_rt-ac85p-squashfs-sysupgrade.bin",
+   "sha256": "294726d1960e6051e57a20d74a4bb92b33273d178cadd9465c5919486bd59536",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ramips/mt7621/openwrt-21.02.7-ramips-mt7621-asus_rt-ac85p-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ramips/mt7621",
+   "profile": "tplink_re350-v1",
+   "image": "openwrt-21.02.7-ramips-mt7621-tplink_re350-v1-squashfs-sysupgrade.bin",
+   "sha256": "f978003ac173901734e772ac190510fce7e3dae94cf636a78c8f1c6bafb1c678",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ramips/mt7621/openwrt-21.02.7-ramips-mt7621-tplink_re350-v1-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ramips/mt7621",
+   "profile": "linksys_ea7300-v2",
+   "image": "openwrt-21.02.7-ramips-mt7621-linksys_ea7300-v2-squashfs-sysupgrade.bin",
+   "sha256": "75dd4b355f43b1e0e66837851732527c66cd4ef0078271ba37dcef9cc2565c96",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ramips/mt7621/openwrt-21.02.7-ramips-mt7621-linksys_ea7300-v2-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ramips/mt76x8",
+   "profile": "hilink_hlk-7628n",
+   "image": "openwrt-21.02.7-ramips-mt76x8-hilink_hlk-7628n-squashfs-sysupgrade.bin",
+   "sha256": "56b6bebb557a08f5d607bc1aab66751f2c0961ca0de01d2fad53f0ac94c34d85",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ramips/mt76x8/openwrt-21.02.7-ramips-mt76x8-hilink_hlk-7628n-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ramips/mt76x8",
+   "profile": "d-team_pbr-d1",
+   "image": "openwrt-21.02.7-ramips-mt76x8-d-team_pbr-d1-squashfs-sysupgrade.bin",
+   "sha256": "738555f9bc40adc3967508f54bd214e4185872cabcda5fa74cb2a410b2ce29f2",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ramips/mt76x8/openwrt-21.02.7-ramips-mt76x8-d-team_pbr-d1-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ramips/mt76x8",
+   "profile": "elecom_wrc-1167fs",
+   "image": "openwrt-21.02.7-ramips-mt76x8-elecom_wrc-1167fs-squashfs-sysupgrade.bin",
+   "sha256": "e042f0481035da36d7c80cb90287e47dc58c82f6ea5defd52c83d30650f7bb27",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ramips/mt76x8/openwrt-21.02.7-ramips-mt76x8-elecom_wrc-1167fs-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ipq40xx/generic",
+   "profile": "engenius_ens620ext",
+   "image": "openwrt-21.02.7-ipq40xx-generic-engenius_ens620ext-squashfs-sysupgrade.bin",
+   "sha256": "e380023aba31847c7120747aa4f7fa40db00d26f08dd9267f99e6dd7e0f8ee17",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ipq40xx/generic/openwrt-21.02.7-ipq40xx-generic-engenius_ens620ext-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ipq40xx/generic",
+   "profile": "engenius_emr3500",
+   "image": "openwrt-21.02.7-ipq40xx-generic-engenius_emr3500-squashfs-sysupgrade.bin",
+   "sha256": "5879cbae39a04e7b1ce5d54d35ea8a30bc88d270702dd4577abe66f80b93e32c",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ipq40xx/generic/openwrt-21.02.7-ipq40xx-generic-engenius_emr3500-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "ipq40xx/generic",
+   "profile": "glinet_gl-s1300",
+   "image": "openwrt-21.02.7-ipq40xx-generic-glinet_gl-s1300-squashfs-sysupgrade.bin",
+   "sha256": "65211efb3b2bb681e2192bd528587785d70d4cbadac772b9c1e983d8a38be025",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/ipq40xx/generic/openwrt-21.02.7-ipq40xx-generic-glinet_gl-s1300-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "mvebu/cortexa9",
+   "profile": "buffalo_ls421de",
+   "image": "openwrt-21.02.7-mvebu-cortexa9-buffalo_ls421de-squashfs-sysupgrade.bin",
+   "sha256": "8fead27ec6c9d3853e7f2db679d3625b63337477ee6861e922ad2327007c448c",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/mvebu/cortexa9/openwrt-21.02.7-mvebu-cortexa9-buffalo_ls421de-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "mvebu/cortexa9",
+   "profile": "plathome_openblocks-ax3-4",
+   "image": "openwrt-21.02.7-mvebu-cortexa9-plathome_openblocks-ax3-4-squashfs-sysupgrade.bin",
+   "sha256": "71f49209e8e05b1ea25d9253752249d396d6057f39683e635716788c291d6947",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/mvebu/cortexa9/openwrt-21.02.7-mvebu-cortexa9-plathome_openblocks-ax3-4-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "mvebu/cortexa9",
+   "profile": "marvell_axp-db",
+   "image": "openwrt-21.02.7-mvebu-cortexa9-marvell_axp-db-squashfs-sysupgrade.bin",
+   "sha256": "82a70bf0b6cea97264da92b58a58e3a402d83944bc75db1fb4d7dd21d7657ba7",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/mvebu/cortexa9/openwrt-21.02.7-mvebu-cortexa9-marvell_axp-db-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "mediatek/mt7622",
+   "profile": "ubnt_unifi-6-lr",
+   "image": "openwrt-21.02.7-mediatek-mt7622-ubnt_unifi-6-lr-squashfs-sysupgrade.bin",
+   "sha256": "0ec8c46521ed079c575f951bac4786d3ce1c6b4ae581c4687c0a99ce61dae759",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/mediatek/mt7622/openwrt-21.02.7-mediatek-mt7622-ubnt_unifi-6-lr-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "mediatek/mt7622",
+   "profile": "bpi_bananapi-r64",
+   "image": "openwrt-21.02.7-mediatek-mt7622-bpi_bananapi-r64-squashfs-sysupgrade.bin",
+   "sha256": "09817ac9c05bc33e7ecc5fc841f2a66f0d0bfac348252c56e90d181b7f1ada9d",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/mediatek/mt7622/openwrt-21.02.7-mediatek-mt7622-bpi_bananapi-r64-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "mediatek/mt7622",
+   "profile": "elecom_wrc-2533gent",
+   "image": "openwrt-21.02.7-mediatek-mt7622-elecom_wrc-2533gent-squashfs-sysupgrade.bin",
+   "sha256": "87e7de24757c61464e8025948193b69c21c937a8c72feabd336bb1c069dd8d67",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/mediatek/mt7622/openwrt-21.02.7-mediatek-mt7622-elecom_wrc-2533gent-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "21.02.7",
+   "target": "rockchip/armv8",
+   "profile": "pine64_rockpro64",
+   "image": "openwrt-21.02.7-rockchip-armv8-pine64_rockpro64-squashfs-sysupgrade.img.gz",
+   "sha256": "a2a0d9a3b002f56d046f32ecbc7a0ec9ce7dcbdd0266100e73736e8100d81846",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/rockchip/armv8/openwrt-21.02.7-rockchip-armv8-pine64_rockpro64-squashfs-sysupgrade.img.gz"
+  },
+  {
+   "release": "21.02.7",
+   "target": "rockchip/armv8",
+   "profile": "radxa_rock-pi-4",
+   "image": "openwrt-21.02.7-rockchip-armv8-radxa_rock-pi-4-squashfs-sysupgrade.img.gz",
+   "sha256": "7d62af1afefcfa16c7add009f9da8f4e1719f7a9eb3eccf1cb89206c07df969c",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/rockchip/armv8/openwrt-21.02.7-rockchip-armv8-radxa_rock-pi-4-squashfs-sysupgrade.img.gz"
+  },
+  {
+   "release": "21.02.7",
+   "target": "rockchip/armv8",
+   "profile": "friendlyarm_nanopi-r2s",
+   "image": "openwrt-21.02.7-rockchip-armv8-friendlyarm_nanopi-r2s-squashfs-sysupgrade.img.gz",
+   "sha256": "159edc36fec4f34fb3c32d458a23587d7d31b8da95e0296dcfb2aff97c4c0e85",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/rockchip/armv8/openwrt-21.02.7-rockchip-armv8-friendlyarm_nanopi-r2s-squashfs-sysupgrade.img.gz"
+  },
+  {
+   "release": "21.02.7",
+   "target": "bcm27xx/bcm2711",
+   "profile": "rpi-4",
+   "image": "openwrt-21.02.7-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz",
+   "sha256": "37935bc1aadd11fdc867aa64e8b5ea951d84efaf10b8340f89feea11946f2ec8",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/bcm27xx/bcm2711/openwrt-21.02.7-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz"
+  },
+  {
+   "release": "21.02.7",
+   "target": "x86/64",
+   "profile": "generic",
+   "image": "openwrt-21.02.7-x86-64-generic-squashfs-combined.img.gz",
+   "sha256": "41531b886e725b54017fa205b5c358db9f76f1d486bb1574893d255ea4573181",
+   "url": "https://downloads.openwrt.org/releases/21.02.7/targets/x86/64/openwrt-21.02.7-x86-64-generic-squashfs-combined.img.gz"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ath79/generic",
+   "profile": "engenius_eap300-v2",
+   "image": "openwrt-22.03.7-ath79-generic-engenius_eap300-v2-squashfs-sysupgrade.bin",
+   "sha256": "ecc8cce24faa28d35c282a327131ce413740c9db22bc51893c62ea2b5164e7c1",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ath79/generic/openwrt-22.03.7-ath79-generic-engenius_eap300-v2-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ath79/generic",
+   "profile": "dlink_dir-825-b1",
+   "image": "openwrt-22.03.7-ath79-generic-dlink_dir-825-b1-squashfs-sysupgrade.bin",
+   "sha256": "43220645ee8358a4bc683b0abfa0d3a2377b48432ddf637ec1cb52c3fbeedf5e",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ath79/generic/openwrt-22.03.7-ath79-generic-dlink_dir-825-b1-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ath79/generic",
+   "profile": "tplink_archer-a9-v6",
+   "image": "openwrt-22.03.7-ath79-generic-tplink_archer-a9-v6-squashfs-sysupgrade.bin",
+   "sha256": "08b5103ff5055caa3ce8609465063304262fb160c72fcee36af1bdde3a682091",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ath79/generic/openwrt-22.03.7-ath79-generic-tplink_archer-a9-v6-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "lantiq/xrx200",
+   "profile": "avm_fritz7362sl",
+   "image": "openwrt-22.03.7-lantiq-xrx200-avm_fritz7362sl-squashfs-sysupgrade.bin",
+   "sha256": "38fad9fc042491065038cbc268e086683960652f08b8a01454c4435b67eab6bc",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/lantiq/xrx200/openwrt-22.03.7-lantiq-xrx200-avm_fritz7362sl-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "lantiq/xrx200",
+   "profile": "tplink_vr200v",
+   "image": "openwrt-22.03.7-lantiq-xrx200-tplink_vr200v-squashfs-sysupgrade.bin",
+   "sha256": "ae2240eedbe64f67a81258c0d318138acfbf165c7785423b619c3418eb75a829",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/lantiq/xrx200/openwrt-22.03.7-lantiq-xrx200-tplink_vr200v-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "lantiq/xrx200",
+   "profile": "zyxel_p-2812hnu-f1",
+   "image": "openwrt-22.03.7-lantiq-xrx200-zyxel_p-2812hnu-f1-squashfs-sysupgrade.bin",
+   "sha256": "d4cb4a5b2923257e7554cd0b908675614ebb4b87cff2e8a670e4709698259fa5",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/lantiq/xrx200/openwrt-22.03.7-lantiq-xrx200-zyxel_p-2812hnu-f1-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ramips/mt7621",
+   "profile": "unielec_u7621-06-16m",
+   "image": "openwrt-22.03.7-ramips-mt7621-unielec_u7621-06-16m-squashfs-sysupgrade.bin",
+   "sha256": "5a5011639e88423afc0db7d779b27d87a42b9d5f42bb77da91f9c21e22c26fba",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ramips/mt7621/openwrt-22.03.7-ramips-mt7621-unielec_u7621-06-16m-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ramips/mt7621",
+   "profile": "zbtlink_zbt-we3526",
+   "image": "openwrt-22.03.7-ramips-mt7621-zbtlink_zbt-we3526-squashfs-sysupgrade.bin",
+   "sha256": "d24e2c929816cc805063d423ce3645993b1d343c2a3b64dc538635f55fc2f42d",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ramips/mt7621/openwrt-22.03.7-ramips-mt7621-zbtlink_zbt-we3526-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ramips/mt7621",
+   "profile": "glinet_gl-mt1300",
+   "image": "openwrt-22.03.7-ramips-mt7621-glinet_gl-mt1300-squashfs-sysupgrade.bin",
+   "sha256": "d32b4ad9dc04c6aa9a6db5d0c44a107f81e1d301af95a889497c5c29aabca169",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ramips/mt7621/openwrt-22.03.7-ramips-mt7621-glinet_gl-mt1300-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ramips/mt76x8",
+   "profile": "asus_rt-ac1200-v2",
+   "image": "openwrt-22.03.7-ramips-mt76x8-asus_rt-ac1200-v2-squashfs-sysupgrade.bin",
+   "sha256": "316dff118c782e10af7c1e68cae5d1a3d2b2a5ef469326cf1aae900caee8e828",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ramips/mt76x8/openwrt-22.03.7-ramips-mt76x8-asus_rt-ac1200-v2-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ramips/mt76x8",
+   "profile": "tplink_tl-wr840n-v4",
+   "image": "openwrt-22.03.7-ramips-mt76x8-tplink_tl-wr840n-v4-squashfs-sysupgrade.bin",
+   "sha256": "ed98b8feb1a638ebc4b339abced3ff0cce367ee8e7a59d69a7a8355cbb4f59a0",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ramips/mt76x8/openwrt-22.03.7-ramips-mt76x8-tplink_tl-wr840n-v4-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ramips/mt76x8",
+   "profile": "jotale_js76x8-32m",
+   "image": "openwrt-22.03.7-ramips-mt76x8-jotale_js76x8-32m-squashfs-sysupgrade.bin",
+   "sha256": "2dbc49436b1457c7efb1648a6599d78417246bfbc4deabaa972d62622f035459",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ramips/mt76x8/openwrt-22.03.7-ramips-mt76x8-jotale_js76x8-32m-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ipq40xx/generic",
+   "profile": "netgear_rbs50",
+   "image": "openwrt-22.03.7-ipq40xx-generic-netgear_rbs50-squashfs-sysupgrade.bin",
+   "sha256": "2cc01a894fab46fbf61fa960b9dec2c49a6cbcc2267ebcf5a1513ec0babb410f",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ipq40xx/generic/openwrt-22.03.7-ipq40xx-generic-netgear_rbs50-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ipq40xx/generic",
+   "profile": "plasmacloud_pa2200",
+   "image": "openwrt-22.03.7-ipq40xx-generic-plasmacloud_pa2200-squashfs-sysupgrade.bin",
+   "sha256": "db6ca411547ec2d305bd58e4ef9e5c9558237fb24c2f2cf4e7f2ab44b888bbe8",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ipq40xx/generic/openwrt-22.03.7-ipq40xx-generic-plasmacloud_pa2200-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "ipq40xx/generic",
+   "profile": "zte_mf289f",
+   "image": "openwrt-22.03.7-ipq40xx-generic-zte_mf289f-squashfs-sysupgrade.bin",
+   "sha256": "c61d2d9a2cbb46923e2f40492e052e1baf207859f9ad7c4f90a3bd63baa81da5",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/ipq40xx/generic/openwrt-22.03.7-ipq40xx-generic-zte_mf289f-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "mvebu/cortexa9",
+   "profile": "iptime_nas1dual",
+   "image": "openwrt-22.03.7-mvebu-cortexa9-iptime_nas1dual-squashfs-sysupgrade.bin",
+   "sha256": "78a675a2f6e1ece3adb2e3f873815ebb9872054bb64e3f7f9f279e9070e15e57",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/mvebu/cortexa9/openwrt-22.03.7-mvebu-cortexa9-iptime_nas1dual-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "mvebu/cortexa9",
+   "profile": "globalscale_mirabox",
+   "image": "openwrt-22.03.7-mvebu-cortexa9-globalscale_mirabox-squashfs-sysupgrade.bin",
+   "sha256": "5fd65ccc71375f26c6af5f964b3a23f46a2c46747826fe2f88b8bc4ee5c9c1eb",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/mvebu/cortexa9/openwrt-22.03.7-mvebu-cortexa9-globalscale_mirabox-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "mvebu/cortexa9",
+   "profile": "marvell_a370-db",
+   "image": "openwrt-22.03.7-mvebu-cortexa9-marvell_a370-db-squashfs-sysupgrade.bin",
+   "sha256": "b17dc7b65e95cd690946bc48d4fdeaf0fccff7301b8a79ff0c4de1b54eeb35e9",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/mvebu/cortexa9/openwrt-22.03.7-mvebu-cortexa9-marvell_a370-db-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "mediatek/mt7622",
+   "profile": "mediatek_mt7622-rfb1-ubi",
+   "image": "openwrt-22.03.7-mediatek-mt7622-mediatek_mt7622-rfb1-ubi-squashfs-sysupgrade.bin",
+   "sha256": "40a81ae06a5c1eb8005f347cbdfd370161f2146868f3bd8ed26c9eed408e54d1",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/mediatek/mt7622/openwrt-22.03.7-mediatek-mt7622-mediatek_mt7622-rfb1-ubi-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "mediatek/mt7622",
+   "profile": "ubnt_unifi-6-lr-v1",
+   "image": "openwrt-22.03.7-mediatek-mt7622-ubnt_unifi-6-lr-v1-squashfs-sysupgrade.bin",
+   "sha256": "d858076647cfa0299d4045e4157d8e9119ee9da05393595f3fd08aed7af7575e",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/mediatek/mt7622/openwrt-22.03.7-mediatek-mt7622-ubnt_unifi-6-lr-v1-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "mediatek/mt7622",
+   "profile": "elecom_wrc-2533gent",
+   "image": "openwrt-22.03.7-mediatek-mt7622-elecom_wrc-2533gent-squashfs-sysupgrade.bin",
+   "sha256": "43d5c4070774974a7782204a0797af20cbb4e41f39aab5432759edb5b904eac0",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/mediatek/mt7622/openwrt-22.03.7-mediatek-mt7622-elecom_wrc-2533gent-squashfs-sysupgrade.bin"
+  },
+  {
+   "release": "22.03.7",
+   "target": "rockchip/armv8",
+   "profile": "radxa_rock-pi-4a",
+   "image": "openwrt-22.03.7-rockchip-armv8-radxa_rock-pi-4a-squashfs-sysupgrade.img.gz",
+   "sha256": "10298c1e6dd6ce6529b21c63b15b7316ef5bb45dcc5e719a158d9bf7f4bcce4e",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/rockchip/armv8/openwrt-22.03.7-rockchip-armv8-radxa_rock-pi-4a-squashfs-sysupgrade.img.gz"
+  },
+  {
+   "release": "22.03.7",
+   "target": "rockchip/armv8",
+   "profile": "pine64_rockpro64",
+   "image": "openwrt-22.03.7-rockchip-armv8-pine64_rockpro64-squashfs-sysupgrade.img.gz",
+   "sha256": "0974a170c8b4c1bf0be74e0dfba6d1685cac2412c7c61bc4991fc0bc5327f59d",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/rockchip/armv8/openwrt-22.03.7-rockchip-armv8-pine64_rockpro64-squashfs-sysupgrade.img.gz"
+  },
+  {
+   "release": "22.03.7",
+   "target": "rockchip/armv8",
+   "profile": "friendlyarm_nanopi-r2s",
+   "image": "openwrt-22.03.7-rockchip-armv8-friendlyarm_nanopi-r2s-squashfs-sysupgrade.img.gz",
+   "sha256": "985821bc6c2ecefd4a371ea2270f8af1deca4b87d95b03887ba1a4715dcb8580",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/rockchip/armv8/openwrt-22.03.7-rockchip-armv8-friendlyarm_nanopi-r2s-squashfs-sysupgrade.img.gz"
+  },
+  {
+   "release": "22.03.7",
+   "target": "bcm27xx/bcm2711",
+   "profile": "rpi-4",
+   "image": "openwrt-22.03.7-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz",
+   "sha256": "fa4ec3767e72804980e98680d2f60a28ee1cc42d9fa0a145127e15932ed371a9",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/bcm27xx/bcm2711/openwrt-22.03.7-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz"
+  },
+  {
+   "release": "22.03.7",
+   "target": "x86/64",
+   "profile": "generic",
+   "image": "openwrt-22.03.7-x86-64-generic-squashfs-combined.img.gz",
+   "sha256": "7647a98cdea956cc076bea35dcea2b054e51ff2efac93e2643362116b8e6eb77",
+   "url": "https://downloads.openwrt.org/releases/22.03.7/targets/x86/64/openwrt-22.03.7-x86-64-generic-squashfs-combined.img.gz"
+  }
+ ]
+}

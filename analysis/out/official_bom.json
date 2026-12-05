@@ -1,0 +1,82 @@
+{
+ "23.05.6": {
+  "spec": [
+   "1.4"
+  ],
+  "components": 128.7,
+  "cpe": 0.1297244953345603,
+  "purl": 0.0,
+  "licence": 0.9869938452193061,
+  "supplier": 0.0,
+  "hash": 0.0,
+  "version": 1.0,
+  "dependencies": 0.0,
+  "sbom_author": 0.0,
+  "timestamp": 1.0,
+  "n_sboms": 10
+ },
+ "24.10.0": {
+  "spec": [
+   "1.4"
+  ],
+  "components": 132.2,
+  "cpe": 0.12954689935969962,
+  "purl": 0.0,
+  "licence": 0.9948948611949398,
+  "supplier": 0.0,
+  "hash": 0.0,
+  "version": 1.0,
+  "dependencies": 0.0,
+  "sbom_author": 0.0,
+  "timestamp": 1.0,
+  "n_sboms": 10
+ },
+ "24.10.8": {
+  "spec": [
+   "1.4"
+  ],
+  "components": 132.2,
+  "cpe": 0.38274056869702333,
+  "purl": 0.0,
+  "licence": 0.9948948611949398,
+  "supplier": 0.0,
+  "hash": 0.0,
+  "version": 1.0,
+  "dependencies": 0.0,
+  "sbom_author": 0.0,
+  "timestamp": 1.0,
+  "n_sboms": 10
+ },
+ "25.12.6": {
+  "spec": [
+   "1.4"
+  ],
+  "components": 138.5,
+  "cpe": 0.36202734024991334,
+  "purl": 0.0,
+  "licence": 0.9951768439332118,
+  "supplier": 0.0,
+  "hash": 0.0,
+  "version": 1.0,
+  "dependencies": 0.0,
+  "sbom_author": 0.0,
+  "timestamp": 1.0,
+  "n_sboms": 10
+ },
+ "all": {
+  "spec": [
+   "1.4"
+  ],
+  "components": 132.9,
+  "cpe": 0.25100982591029913,
+  "purl": 0.0,
+  "licence": 0.9929901028855994,
+  "supplier": 0.0,
+  "hash": 0.0,
+  "version": 1.0,
+  "dependencies": 0.0,
+  "sbom_author": 0.0,
+  "timestamp": 1.0,
+  "n_sboms": 40
+ }
+}

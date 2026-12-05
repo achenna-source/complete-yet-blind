@@ -1,0 +1,37 @@
+{
+ "21.02.7": {
+  "source": "index CPE-ID",
+  "packages": 8560,
+  "with_cpe": 2127
+ },
+ "22.03.7": {
+  "source": "index CPE-ID",
+  "packages": 8734,
+  "with_cpe": 2405
+ },
+ "23.05.6": {
+  "source": "index CPE-ID",
+  "packages": 8984,
+  "with_cpe": 2948
+ },
+ "24.10.0": {
+  "source": "index CPE-ID",
+  "packages": 9643,
+  "with_cpe": 3033
+ },
+ "24.10.8": {
+  "source": "index CPE-ID",
+  "packages": 9643,
+  "with_cpe": 3033
+ },
+ "validation_24.10.8": {
+  "agree": 3041,
+  "disagree": 17,
+  "no_makefile_match": 6585
+ },
+ "25.12.6": {
+  "source": "Makefile PKG_CPE_ID via index.json names",
+  "packages": 10102,
+  "with_cpe": 1460
+ }
+}

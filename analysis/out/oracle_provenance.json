@@ -1,0 +1,10 @@
+{
+ "unique_entries": 453,
+ "by_kind": {
+  "cna_only": 55,
+  "nvd": 345,
+  "via_chain": 53
+ },
+ "cna_supported_not_nvd": 108,
+ "published_after_grype_db": []
+}

@@ -1,0 +1,242 @@
+{
+ "23.05.6 ath79/generic": {
+  "raw_n": 30,
+  "converted_n": 30,
+  "distinct_raw": 30,
+  "distinct_converted": 30
+ },
+ "23.05.6 lantiq/xrx200": {
+  "raw_n": 33,
+  "converted_n": 33,
+  "distinct_raw": 33,
+  "distinct_converted": 33
+ },
+ "23.05.6 ramips/mt7621": {
+  "raw_n": 30,
+  "converted_n": 30,
+  "distinct_raw": 30,
+  "distinct_converted": 30
+ },
+ "23.05.6 ramips/mt76x8": {
+  "raw_n": 30,
+  "converted_n": 30,
+  "distinct_raw": 30,
+  "distinct_converted": 30
+ },
+ "23.05.6 ipq40xx/generic": {
+  "raw_n": 30,
+  "converted_n": 30,
+  "distinct_raw": 30,
+  "distinct_converted": 30
+ },
+ "23.05.6 mvebu/cortexa9": {
+  "raw_n": 30,
+  "converted_n": 30,
+  "distinct_raw": 30,
+  "distinct_converted": 30
+ },
+ "23.05.6 mediatek/mt7622": {
+  "raw_n": 30,
+  "converted_n": 30,
+  "distinct_raw": 30,
+  "distinct_converted": 30
+ },
+ "23.05.6 rockchip/armv8": {
+  "raw_n": 62,
+  "converted_n": 62,
+  "distinct_raw": 62,
+  "distinct_converted": 62
+ },
+ "23.05.6 bcm27xx/bcm2711": {
+  "raw_n": 62,
+  "converted_n": 62,
+  "distinct_raw": 62,
+  "distinct_converted": 62
+ },
+ "23.05.6 x86/64": {
+  "raw_n": 155,
+  "converted_n": 155,
+  "distinct_raw": 155,
+  "distinct_converted": 155
+ },
+ "24.10.0 ath79/generic": {
+  "raw_n": 29,
+  "converted_n": 29,
+  "distinct_raw": 29,
+  "distinct_converted": 29
+ },
+ "24.10.0 lantiq/xrx200": {
+  "raw_n": 31,
+  "converted_n": 31,
+  "distinct_raw": 31,
+  "distinct_converted": 31
+ },
+ "24.10.0 ramips/mt7621": {
+  "raw_n": 29,
+  "converted_n": 29,
+  "distinct_raw": 29,
+  "distinct_converted": 29
+ },
+ "24.10.0 ramips/mt76x8": {
+  "raw_n": 29,
+  "converted_n": 29,
+  "distinct_raw": 29,
+  "distinct_converted": 29
+ },
+ "24.10.0 ipq40xx/generic": {
+  "raw_n": 29,
+  "converted_n": 29,
+  "distinct_raw": 29,
+  "distinct_converted": 29
+ },
+ "24.10.0 mvebu/cortexa9": {
+  "raw_n": 29,
+  "converted_n": 29,
+  "distinct_raw": 29,
+  "distinct_converted": 29
+ },
+ "24.10.0 mediatek/mt7622": {
+  "raw_n": 29,
+  "converted_n": 29,
+  "distinct_raw": 29,
+  "distinct_converted": 29
+ },
+ "24.10.0 rockchip/armv8": {
+  "raw_n": 61,
+  "converted_n": 61,
+  "distinct_raw": 61,
+  "distinct_converted": 61
+ },
+ "24.10.0 bcm27xx/bcm2711": {
+  "raw_n": 61,
+  "converted_n": 61,
+  "distinct_raw": 61,
+  "distinct_converted": 61
+ },
+ "24.10.0 x86/64": {
+  "raw_n": 112,
+  "converted_n": 112,
+  "distinct_raw": 112,
+  "distinct_converted": 112
+ },
+ "24.10.8 ath79/generic": {
+  "raw_n": 154920,
+  "converted_n": 154920,
+  "distinct_raw": 3984,
+  "distinct_converted": 3984
+ },
+ "24.10.8 lantiq/xrx200": {
+  "raw_n": 119174,
+  "converted_n": 119174,
+  "distinct_raw": 3986,
+  "distinct_converted": 3986
+ },
+ "24.10.8 ramips/mt7621": {
+  "raw_n": 131088,
+  "converted_n": 131088,
+  "distinct_raw": 3984,
+  "distinct_converted": 3984
+ },
+ "24.10.8 ramips/mt76x8": {
+  "raw_n": 154920,
+  "converted_n": 154920,
+  "distinct_raw": 3984,
+  "distinct_converted": 3984
+ },
+ "24.10.8 ipq40xx/generic": {
+  "raw_n": 182724,
+  "converted_n": 182724,
+  "distinct_raw": 3984,
+  "distinct_converted": 3984
+ },
+ "24.10.8 mvebu/cortexa9": {
+  "raw_n": 91368,
+  "converted_n": 91368,
+  "distinct_raw": 3984,
+  "distinct_converted": 3984
+ },
+ "24.10.8 mediatek/mt7622": {
+  "raw_n": 158892,
+  "converted_n": 158892,
+  "distinct_raw": 3984,
+  "distinct_converted": 3984
+ },
+ "24.10.8 rockchip/armv8": {
+  "raw_n": 91400,
+  "converted_n": 91400,
+  "distinct_raw": 4016,
+  "distinct_converted": 4016
+ },
+ "24.10.8 bcm27xx/bcm2711": {
+  "raw_n": 143036,
+  "converted_n": 143036,
+  "distinct_raw": 4016,
+  "distinct_converted": 4016
+ },
+ "24.10.8 x86/64": {
+  "raw_n": 115283,
+  "converted_n": 115283,
+  "distinct_raw": 4067,
+  "distinct_converted": 4067
+ },
+ "25.12.6 ath79/generic": {
+  "raw_n": 44516,
+  "converted_n": 44516,
+  "distinct_raw": 1208,
+  "distinct_converted": 1208
+ },
+ "25.12.6 lantiq/xrx200": {
+  "raw_n": 34893,
+  "converted_n": 34893,
+  "distinct_raw": 1209,
+  "distinct_converted": 1209
+ },
+ "25.12.6 ramips/mt7621": {
+  "raw_n": 37298,
+  "converted_n": 37298,
+  "distinct_raw": 1208,
+  "distinct_converted": 1208
+ },
+ "25.12.6 ramips/mt76x8": {
+  "raw_n": 44516,
+  "converted_n": 44516,
+  "distinct_raw": 1208,
+  "distinct_converted": 1208
+ },
+ "25.12.6 ipq40xx/generic": {
+  "raw_n": 56546,
+  "converted_n": 56546,
+  "distinct_raw": 1208,
+  "distinct_converted": 1208
+ },
+ "25.12.6 mvebu/cortexa9": {
+  "raw_n": 25268,
+  "converted_n": 25268,
+  "distinct_raw": 1208,
+  "distinct_converted": 1208
+ },
+ "25.12.6 mediatek/mt7622": {
+  "raw_n": 46922,
+  "converted_n": 46922,
+  "distinct_raw": 1208,
+  "distinct_converted": 1208
+ },
+ "25.12.6 rockchip/armv8": {
+  "raw_n": 25284,
+  "converted_n": 25284,
+  "distinct_raw": 1224,
+  "distinct_converted": 1224
+ },
+ "25.12.6 bcm27xx/bcm2711": {
+  "raw_n": 42126,
+  "converted_n": 42126,
+  "distinct_raw": 1224,
+  "distinct_converted": 1224
+ },
+ "25.12.6 x86/64": {
+  "raw_n": 32553,
+  "converted_n": 32553,
+  "distinct_raw": 1275,
+  "distinct_converted": 1275
+ }
+}

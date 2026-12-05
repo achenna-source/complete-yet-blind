@@ -1,0 +1,541 @@
+{
+ "shard": "3",
+ "pins": {
+  "syft": "v1.57.2",
+  "grype": "v0.122.1",
+  "trivy": "v0.76.2",
+  "cve-bin-tool": "3.4"
+ },
+ "databases": {
+  "grype_db_sha256_ok": true,
+  "grype_db": "{\n \"schemaVersion\": \"v6.1.10\",\n \"from\": \"manual import\",\n \"built\": \"2026-11-23T06:28:32Z\",\n \"path\": \"/root/.cache/grype/db/6/vulnerability.db\",\n \"valid\": true\n}",
+  "trivy_db": "{\"Version\":\"0.76.2\",\"VulnerabilityDB\":{\"Version\":2,\"NextUpdate\":\"2026-11-27T19:04:08.560197215Z\",\"UpdatedAt\":\"2026-11-26T19:04:08.560197506Z\",\"DownloadedAt\":\"2026-11-26T22:10:41.621157234Z\"}}",
+  "cvebin_init": {
+   "rc": 33,
+   "secs": 26.9,
+   "tail": "rHandler(mode=error_mode, logger=LOGGER):            \u2502\n\u2502 \u2771  909 \u2502   \u2502   \u2502   raise CVEDataMissing(\"No data in CVE Database\")           \u2502\n\u2502    910 \u2502                                                                     \u2502\n\u2502    911 \u2502   # Report time of last database update                             \u2502\n\u2502    912 \u2502   db_date = time.strftime(                                          \u2502\n\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\nCVEDataMissing: No data in CVE Database\n"
+  }
+ },
+ "picks": [
+  {
+   "release": "24.10.8",
+   "target": "ath79/generic",
+   "profile": "tplink_archer-c60-v2",
+   "image": "openwrt-24.10.8-ath79-generic-tplink_archer-c60-v2-squashfs-sysupgrade.bin",
+   "sha256": "40dab79ce614eaac62848c04e11bedfce63651f798a5fb902468d7ddfec45eb3",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ath79/generic/openwrt-24.10.8-ath79-generic-tplink_archer-c60-v2-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ath79/generic/openwrt-24.10.8-ath79-generic"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ath79/generic",
+   "profile": "comfast_cf-wr752ac-v1",
+   "image": "openwrt-24.10.8-ath79-generic-comfast_cf-wr752ac-v1-squashfs-sysupgrade.bin",
+   "sha256": "71f5172f72fed780a4acc8b381c148ae9ad72e2e04f45359fdb4d2bf87ddf956",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ath79/generic/openwrt-24.10.8-ath79-generic-comfast_cf-wr752ac-v1-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ath79/generic/openwrt-24.10.8-ath79-generic"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ath79/generic",
+   "profile": "openmesh_a40",
+   "image": "openwrt-24.10.8-ath79-generic-openmesh_a40-squashfs-sysupgrade.bin",
+   "sha256": "4d4c8b2b42a37836c36d1ec1df2c8ae3be576bb859af9659f864c7024cb1004c",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ath79/generic/openwrt-24.10.8-ath79-generic-openmesh_a40-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ath79/generic/openwrt-24.10.8-ath79-generic"
+  },
+  {
+   "release": "24.10.8",
+   "target": "lantiq/xrx200",
+   "profile": "arcadyan_vgv7510kw22-nor",
+   "image": "openwrt-24.10.8-lantiq-xrx200-arcadyan_vgv7510kw22-nor-squashfs-sysupgrade.bin",
+   "sha256": "42d7e97037077861f3a92119ef4dbf3e9b11a333eb8104ed2b5deda658974f79",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/lantiq/xrx200/openwrt-24.10.8-lantiq-xrx200-arcadyan_vgv7510kw22-nor-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/lantiq/xrx200/openwrt-24.10.8-lantiq-xrx200"
+  },
+  {
+   "release": "24.10.8",
+   "target": "lantiq/xrx200",
+   "profile": "avm_fritz7430",
+   "image": "openwrt-24.10.8-lantiq-xrx200-avm_fritz7430-squashfs-sysupgrade.bin",
+   "sha256": "1584e6dd73205caa822295651c5e022d19adb3f518c1a13f364cd620d074b3a3",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/lantiq/xrx200/openwrt-24.10.8-lantiq-xrx200-avm_fritz7430-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/lantiq/xrx200/openwrt-24.10.8-lantiq-xrx200"
+  },
+  {
+   "release": "24.10.8",
+   "target": "lantiq/xrx200",
+   "profile": "tplink_vr200",
+   "image": "openwrt-24.10.8-lantiq-xrx200-tplink_vr200-squashfs-sysupgrade.bin",
+   "sha256": "c22eabadc778f8d700c8beff3fed490e291e2a32e289ab117adc6a1edf51857d",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/lantiq/xrx200/openwrt-24.10.8-lantiq-xrx200-tplink_vr200-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/lantiq/xrx200/openwrt-24.10.8-lantiq-xrx200"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ramips/mt7621",
+   "profile": "arcadyan_we410443",
+   "image": "openwrt-24.10.8-ramips-mt7621-arcadyan_we410443-squashfs-sysupgrade.bin",
+   "sha256": "fd7dc2c8363f7eb9f11f6e137d712805fd5a36b2bc81d7677dd0fcd3a57d7883",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-arcadyan_we410443-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ramips/mt7621",
+   "profile": "linksys_ea7300-v1",
+   "image": "openwrt-24.10.8-ramips-mt7621-linksys_ea7300-v1-squashfs-sysupgrade.bin",
+   "sha256": "8f4a7d2f6fb14b6957418014405743e9f1ea56f56bd74b994d4f74e51e683f78",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-linksys_ea7300-v1-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ramips/mt7621",
+   "profile": "totolink_x5000r",
+   "image": "openwrt-24.10.8-ramips-mt7621-totolink_x5000r-squashfs-sysupgrade.bin",
+   "sha256": "e2f80aa9f671f7f99b0a7ec34194f606fa9ae51e20bf23bd66a6fe72765b2f47",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621-totolink_x5000r-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt7621/openwrt-24.10.8-ramips-mt7621"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ramips/mt76x8",
+   "profile": "iptime_a604m",
+   "image": "openwrt-24.10.8-ramips-mt76x8-iptime_a604m-squashfs-sysupgrade.bin",
+   "sha256": "bc846c959a68da25ff6e814aeb1041f0e645daf8bed27638e4e6ed494b8c023f",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt76x8/openwrt-24.10.8-ramips-mt76x8-iptime_a604m-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt76x8/openwrt-24.10.8-ramips-mt76x8"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ramips/mt76x8",
+   "profile": "kroks_kndrt31r19",
+   "image": "openwrt-24.10.8-ramips-mt76x8-kroks_kndrt31r19-squashfs-sysupgrade.bin",
+   "sha256": "d71aff3fb3e02003ea0774917f973dd6b1063867f17a7bdb5857b6df29ee4a61",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt76x8/openwrt-24.10.8-ramips-mt76x8-kroks_kndrt31r19-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt76x8/openwrt-24.10.8-ramips-mt76x8"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ramips/mt76x8",
+   "profile": "cudy_re1200-outdoor-v1",
+   "image": "openwrt-24.10.8-ramips-mt76x8-cudy_re1200-outdoor-v1-squashfs-sysupgrade.bin",
+   "sha256": "73f4019b5fc888bd1adeead67c6fda97d0cfc8dbedafab4270a93c2bd77d311a",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt76x8/openwrt-24.10.8-ramips-mt76x8-cudy_re1200-outdoor-v1-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ramips/mt76x8/openwrt-24.10.8-ramips-mt76x8"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ipq40xx/generic",
+   "profile": "zte_mf289f",
+   "image": "openwrt-24.10.8-ipq40xx-generic-zte_mf289f-squashfs-sysupgrade.bin",
+   "sha256": "21bd6bffd183c63d58e19f509d9e6f2a19e2abab2ff35c9000368873b5e79039",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ipq40xx/generic/openwrt-24.10.8-ipq40xx-generic-zte_mf289f-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a7_neon-vfpv4",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ipq40xx/generic/openwrt-24.10.8-ipq40xx-generic"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ipq40xx/generic",
+   "profile": "aruba_ap-365",
+   "image": "openwrt-24.10.8-ipq40xx-generic-aruba_ap-365-squashfs-sysupgrade.bin",
+   "sha256": "ad80cc569179c6047587c1f8b932cdec683f8599bbda27fc1d460d2ccb3e7197",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ipq40xx/generic/openwrt-24.10.8-ipq40xx-generic-aruba_ap-365-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a7_neon-vfpv4",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ipq40xx/generic/openwrt-24.10.8-ipq40xx-generic"
+  },
+  {
+   "release": "24.10.8",
+   "target": "ipq40xx/generic",
+   "profile": "glinet_gl-b1300",
+   "image": "openwrt-24.10.8-ipq40xx-generic-glinet_gl-b1300-squashfs-sysupgrade.bin",
+   "sha256": "9d73fa1b667625138720edb4c9f547042d90deb19946cef902019fb2795f381f",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/ipq40xx/generic/openwrt-24.10.8-ipq40xx-generic-glinet_gl-b1300-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a7_neon-vfpv4",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/ipq40xx/generic/openwrt-24.10.8-ipq40xx-generic"
+  },
+  {
+   "release": "24.10.8",
+   "target": "mvebu/cortexa9",
+   "profile": "linksys_wrt1900acs",
+   "image": "openwrt-24.10.8-mvebu-cortexa9-linksys_wrt1900acs-squashfs-sysupgrade.bin",
+   "sha256": "792c81a51a3cf6a6458661dc03ab947e98b7f5ffcd8f639ae78f5e4f30816b7c",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/mvebu/cortexa9/openwrt-24.10.8-mvebu-cortexa9-linksys_wrt1900acs-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a9_vfpv3-d16",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/mvebu/cortexa9/openwrt-24.10.8-mvebu-cortexa9"
+  },
+  {
+   "release": "24.10.8",
+   "target": "mvebu/cortexa9",
+   "profile": "fortinet_fwf-51e",
+   "image": "openwrt-24.10.8-mvebu-cortexa9-fortinet_fwf-51e-squashfs-sysupgrade.bin",
+   "sha256": "0b7eb8ec3821899c148ac74737870d325b3c555d2244b4a73d7bdee027cf0b42",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/mvebu/cortexa9/openwrt-24.10.8-mvebu-cortexa9-fortinet_fwf-51e-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a9_vfpv3-d16",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/mvebu/cortexa9/openwrt-24.10.8-mvebu-cortexa9"
+  },
+  {
+   "release": "24.10.8",
+   "target": "mvebu/cortexa9",
+   "profile": "fortinet_fwf-50e-2r",
+   "image": "openwrt-24.10.8-mvebu-cortexa9-fortinet_fwf-50e-2r-squashfs-sysupgrade.bin",
+   "sha256": "dc71a54ffbcdc22054ab34d8c8a0bd7803fa1650c1f7140b11b60d47ea06a2c5",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/mvebu/cortexa9/openwrt-24.10.8-mvebu-cortexa9-fortinet_fwf-50e-2r-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a9_vfpv3-d16",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/mvebu/cortexa9/openwrt-24.10.8-mvebu-cortexa9"
+  },
+  {
+   "release": "24.10.8",
+   "target": "mediatek/mt7622",
+   "profile": "ubnt_unifi-6-lr-v3",
+   "image": "openwrt-24.10.8-mediatek-mt7622-ubnt_unifi-6-lr-v3-squashfs-sysupgrade.bin",
+   "sha256": "1d5a043de0e55eee0c7afe2c546d768c137d7435b02d7dec97cc374ce4155477",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/mediatek/mt7622/openwrt-24.10.8-mediatek-mt7622-ubnt_unifi-6-lr-v3-squashfs-sysupgrade.bin",
+   "arch": "aarch64_cortex-a53",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/mediatek/mt7622/openwrt-24.10.8-mediatek-mt7622"
+  },
+  {
+   "release": "24.10.8",
+   "target": "mediatek/mt7622",
+   "profile": "ubnt_unifi-6-lr-v1-ubootmod",
+   "image": "openwrt-24.10.8-mediatek-mt7622-ubnt_unifi-6-lr-v1-ubootmod-squashfs-sysupgrade.itb",
+   "sha256": "f0105f7ddc46527e72337ebd6589c0fed4513568b92d092b39bee7f6ebe1a61a",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/mediatek/mt7622/openwrt-24.10.8-mediatek-mt7622-ubnt_unifi-6-lr-v1-ubootmod-squashfs-sysupgrade.itb",
+   "arch": "aarch64_cortex-a53",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/mediatek/mt7622/openwrt-24.10.8-mediatek-mt7622"
+  },
+  {
+   "release": "24.10.8",
+   "target": "mediatek/mt7622",
+   "profile": "dlink_eagle-pro-ai-r32-a1",
+   "image": "openwrt-24.10.8-mediatek-mt7622-dlink_eagle-pro-ai-r32-a1-squashfs-sysupgrade.bin",
+   "sha256": "1c9319a09f26790a1999146b8ab6c45496814868e0e428854d219d926a6fc0de",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/mediatek/mt7622/openwrt-24.10.8-mediatek-mt7622-dlink_eagle-pro-ai-r32-a1-squashfs-sysupgrade.bin",
+   "arch": "aarch64_cortex-a53",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/mediatek/mt7622/openwrt-24.10.8-mediatek-mt7622"
+  },
+  {
+   "release": "24.10.8",
+   "target": "rockchip/armv8",
+   "profile": "friendlyarm_nanopi-r6s",
+   "image": "openwrt-24.10.8-rockchip-armv8-friendlyarm_nanopi-r6s-squashfs-sysupgrade.img.gz",
+   "sha256": "9d12d780f620739d37bb0632a855728e0348103049d3949e4df5069742934762",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/rockchip/armv8/openwrt-24.10.8-rockchip-armv8-friendlyarm_nanopi-r6s-squashfs-sysupgrade.img.gz",
+   "arch": "aarch64_generic",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/rockchip/armv8/openwrt-24.10.8-rockchip-armv8"
+  },
+  {
+   "release": "24.10.8",
+   "target": "rockchip/armv8",
+   "profile": "radxa_zero-3w",
+   "image": "openwrt-24.10.8-rockchip-armv8-radxa_zero-3w-squashfs-sysupgrade.img.gz",
+   "sha256": "44fca2e3eb2a9f2b9b4c6b94a1af13ee51a5a37e04e5b097ab80e496547ded6b",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/rockchip/armv8/openwrt-24.10.8-rockchip-armv8-radxa_zero-3w-squashfs-sysupgrade.img.gz",
+   "arch": "aarch64_generic",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/rockchip/armv8/openwrt-24.10.8-rockchip-armv8"
+  },
+  {
+   "release": "24.10.8",
+   "target": "rockchip/armv8",
+   "profile": "firefly_roc-rk3328-cc",
+   "image": "openwrt-24.10.8-rockchip-armv8-firefly_roc-rk3328-cc-squashfs-sysupgrade.img.gz",
+   "sha256": "906d1374035b007120afd64f87c1269738ea6e09b9218f6edf4966499fbabddb",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/rockchip/armv8/openwrt-24.10.8-rockchip-armv8-firefly_roc-rk3328-cc-squashfs-sysupgrade.img.gz",
+   "arch": "aarch64_generic",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/rockchip/armv8/openwrt-24.10.8-rockchip-armv8"
+  },
+  {
+   "release": "24.10.8",
+   "target": "bcm27xx/bcm2711",
+   "profile": "rpi-4",
+   "image": "openwrt-24.10.8-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz",
+   "sha256": "b6c3d9fe428008d5c5e2f1ea594221eb3ba3afb5cab7b91041dc3d8fd2119dff",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/bcm27xx/bcm2711/openwrt-24.10.8-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz",
+   "arch": "aarch64_cortex-a72",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/bcm27xx/bcm2711/openwrt-24.10.8-bcm27xx-bcm2711"
+  },
+  {
+   "release": "24.10.8",
+   "target": "x86/64",
+   "profile": "generic",
+   "image": "openwrt-24.10.8-x86-64-generic-squashfs-combined.img.gz",
+   "sha256": "8e5baa948e3244a2a5d3fd1a70557c3fcd7ded7cf5e5d5fe12e90bc685326a41",
+   "url": "https://downloads.openwrt.org/releases/24.10.8/targets/x86/64/openwrt-24.10.8-x86-64-generic-squashfs-combined.img.gz",
+   "arch": "x86_64",
+   "base": "https://downloads.openwrt.org/releases/24.10.8/targets/x86/64/openwrt-24.10.8-x86-64"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ath79/generic",
+   "profile": "letv_lba-047-ch",
+   "image": "openwrt-25.12.6-ath79-generic-letv_lba-047-ch-squashfs-sysupgrade.bin",
+   "sha256": "11b354e1afba66ddc4bafe3ea27cdb9f0a7cd8ef6a51bb37d6b3f72512311cbf",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ath79/generic/openwrt-25.12.6-ath79-generic-letv_lba-047-ch-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ath79/generic/openwrt-25.12.6-ath79-generic"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ath79/generic",
+   "profile": "extreme-networks_ws-ap3805i",
+   "image": "openwrt-25.12.6-ath79-generic-extreme-networks_ws-ap3805i-squashfs-sysupgrade.bin",
+   "sha256": "af8aaa1604758dc18999108fa5a776b028a9e32b8412cdd23518b72093d4715f",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ath79/generic/openwrt-25.12.6-ath79-generic-extreme-networks_ws-ap3805i-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ath79/generic/openwrt-25.12.6-ath79-generic"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ath79/generic",
+   "profile": "dlink_dir-825-c1",
+   "image": "openwrt-25.12.6-ath79-generic-dlink_dir-825-c1-squashfs-sysupgrade.bin",
+   "sha256": "b564bb059b030973cd3b39fbd0dbea16d930e7a9bd295a9be0a4f70b46668270",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ath79/generic/openwrt-25.12.6-ath79-generic-dlink_dir-825-c1-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ath79/generic/openwrt-25.12.6-ath79-generic"
+  },
+  {
+   "release": "25.12.6",
+   "target": "lantiq/xrx200",
+   "profile": "avm_fritz3370-rev2-micron",
+   "image": "openwrt-25.12.6-lantiq-xrx200-avm_fritz3370-rev2-micron-squashfs-sysupgrade.bin",
+   "sha256": "98e655f22461f4baef7e21a27ef87fcf7d396cabae13576ed95d1f42607cbd99",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/lantiq/xrx200/openwrt-25.12.6-lantiq-xrx200-avm_fritz3370-rev2-micron-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/lantiq/xrx200/openwrt-25.12.6-lantiq-xrx200"
+  },
+  {
+   "release": "25.12.6",
+   "target": "lantiq/xrx200",
+   "profile": "avm_fritz7490-micron",
+   "image": "openwrt-25.12.6-lantiq-xrx200-avm_fritz7490-micron-squashfs-sysupgrade.bin",
+   "sha256": "47a4739522a9c7e6f1b13425a8c5562f05459a9b5458e1fcf7e4210749118087",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/lantiq/xrx200/openwrt-25.12.6-lantiq-xrx200-avm_fritz7490-micron-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/lantiq/xrx200/openwrt-25.12.6-lantiq-xrx200"
+  },
+  {
+   "release": "25.12.6",
+   "target": "lantiq/xrx200",
+   "profile": "avm_fritz5490",
+   "image": "openwrt-25.12.6-lantiq-xrx200-avm_fritz5490-squashfs-sysupgrade.bin",
+   "sha256": "631dfae34843002e073741db097275c0397611464685c2455449e51108c37ed2",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/lantiq/xrx200/openwrt-25.12.6-lantiq-xrx200-avm_fritz5490-squashfs-sysupgrade.bin",
+   "arch": "mips_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/lantiq/xrx200/openwrt-25.12.6-lantiq-xrx200"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ramips/mt7621",
+   "profile": "yuncore_fap640",
+   "image": "openwrt-25.12.6-ramips-mt7621-yuncore_fap640-squashfs-sysupgrade.bin",
+   "sha256": "5ecfe1a1b96cb4db2bb6b5a0a92ecf365e5c1eb6613e0977d2d7fd8a5ee6dd3d",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-yuncore_fap640-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ramips/mt7621",
+   "profile": "zyxel_nwa50ax",
+   "image": "openwrt-25.12.6-ramips-mt7621-zyxel_nwa50ax-squashfs-sysupgrade.bin",
+   "sha256": "717a81e1fa38f04be281c8b75d9fcdd7aeb38d71f495fb4ed9d6b1adadf19379",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-zyxel_nwa50ax-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ramips/mt7621",
+   "profile": "glinet_gl-mt1300",
+   "image": "openwrt-25.12.6-ramips-mt7621-glinet_gl-mt1300-squashfs-sysupgrade.bin",
+   "sha256": "d44e916eff345688795088aa23802dfe824cbda588a97b3ac25bbd76f9591f77",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-glinet_gl-mt1300-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ramips/mt76x8",
+   "profile": "netgear_r6120",
+   "image": "openwrt-25.12.6-ramips-mt76x8-netgear_r6120-squashfs-sysupgrade.bin",
+   "sha256": "1c0c6b309ab0dc4d13893d11553f7e8a4c4fba457887ccaac2e81ab6c67e2bdf",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt76x8/openwrt-25.12.6-ramips-mt76x8-netgear_r6120-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt76x8/openwrt-25.12.6-ramips-mt76x8"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ramips/mt76x8",
+   "profile": "asus_rt-n12-vp-b1",
+   "image": "openwrt-25.12.6-ramips-mt76x8-asus_rt-n12-vp-b1-squashfs-sysupgrade.bin",
+   "sha256": "1804e94224277636a9da1bef714ae4d02af48a1b18ac099fe71e46fe6160c281",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt76x8/openwrt-25.12.6-ramips-mt76x8-asus_rt-n12-vp-b1-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt76x8/openwrt-25.12.6-ramips-mt76x8"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ramips/mt76x8",
+   "profile": "tplink_archer-c50-v6",
+   "image": "openwrt-25.12.6-ramips-mt76x8-tplink_archer-c50-v6-squashfs-sysupgrade.bin",
+   "sha256": "1cb88ec9dfca5ba9a188be0f431e0ef7c42e3fa41172bff8cf7e90db3d5ea2b3",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt76x8/openwrt-25.12.6-ramips-mt76x8-tplink_archer-c50-v6-squashfs-sysupgrade.bin",
+   "arch": "mipsel_24kc",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt76x8/openwrt-25.12.6-ramips-mt76x8"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ipq40xx/generic",
+   "profile": "yyets_le1",
+   "image": "openwrt-25.12.6-ipq40xx-generic-yyets_le1-squashfs-sysupgrade.bin",
+   "sha256": "a10f9f8bc4498643381bc40e424f946ff93dea61b7da162253e90d95b6705626",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ipq40xx/generic/openwrt-25.12.6-ipq40xx-generic-yyets_le1-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a7_neon-vfpv4",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ipq40xx/generic/openwrt-25.12.6-ipq40xx-generic"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ipq40xx/generic",
+   "profile": "glinet_gl-s1300",
+   "image": "openwrt-25.12.6-ipq40xx-generic-glinet_gl-s1300-squashfs-sysupgrade.bin",
+   "sha256": "4eed6f67ff831569f04906d837331fa09d2a9d6f9f02ce536a9aa0691a4d93db",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ipq40xx/generic/openwrt-25.12.6-ipq40xx-generic-glinet_gl-s1300-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a7_neon-vfpv4",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ipq40xx/generic/openwrt-25.12.6-ipq40xx-generic"
+  },
+  {
+   "release": "25.12.6",
+   "target": "ipq40xx/generic",
+   "profile": "netgear_rbr50",
+   "image": "openwrt-25.12.6-ipq40xx-generic-netgear_rbr50-squashfs-sysupgrade.bin",
+   "sha256": "a0aeb821181b77e590f509ae0b92e852b640865423dc94a8cae7b60aad8dff9a",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ipq40xx/generic/openwrt-25.12.6-ipq40xx-generic-netgear_rbr50-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a7_neon-vfpv4",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/ipq40xx/generic/openwrt-25.12.6-ipq40xx-generic"
+  },
+  {
+   "release": "25.12.6",
+   "target": "mvebu/cortexa9",
+   "profile": "marvell_axp-gp",
+   "image": "openwrt-25.12.6-mvebu-cortexa9-marvell_axp-gp-squashfs-sysupgrade.bin",
+   "sha256": "1237ee58bf3c1ca03ad58ff13da7e13927eb86f4c15cbc5ca6322f139aa9282d",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/mvebu/cortexa9/openwrt-25.12.6-mvebu-cortexa9-marvell_axp-gp-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a9_vfpv3-d16",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/mvebu/cortexa9/openwrt-25.12.6-mvebu-cortexa9"
+  },
+  {
+   "release": "25.12.6",
+   "target": "mvebu/cortexa9",
+   "profile": "ctera_c200-v2",
+   "image": "openwrt-25.12.6-mvebu-cortexa9-ctera_c200-v2-squashfs-sysupgrade.bin",
+   "sha256": "d89074a3836af253ac2ebca16009a1dc5e2ebbea22ec4d64096907b185fedb6b",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/mvebu/cortexa9/openwrt-25.12.6-mvebu-cortexa9-ctera_c200-v2-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a9_vfpv3-d16",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/mvebu/cortexa9/openwrt-25.12.6-mvebu-cortexa9"
+  },
+  {
+   "release": "25.12.6",
+   "target": "mvebu/cortexa9",
+   "profile": "marvell_a385-db-ap",
+   "image": "openwrt-25.12.6-mvebu-cortexa9-marvell_a385-db-ap-squashfs-sysupgrade.bin",
+   "sha256": "7441880b22b01b75080ce16198bd631782dc0d29311b48aa5c9c62946a7fd2d4",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/mvebu/cortexa9/openwrt-25.12.6-mvebu-cortexa9-marvell_a385-db-ap-squashfs-sysupgrade.bin",
+   "arch": "arm_cortex-a9_vfpv3-d16",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/mvebu/cortexa9/openwrt-25.12.6-mvebu-cortexa9"
+  },
+  {
+   "release": "25.12.6",
+   "target": "mediatek/mt7622",
+   "profile": "elecom_wrc-x3200gst3",
+   "image": "openwrt-25.12.6-mediatek-mt7622-elecom_wrc-x3200gst3-squashfs-sysupgrade.bin",
+   "sha256": "6eb5d0e986edf1a145f649e28d9410be0804537563a8dac8598ac3509058ac42",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/mt7622/openwrt-25.12.6-mediatek-mt7622-elecom_wrc-x3200gst3-squashfs-sysupgrade.bin",
+   "arch": "aarch64_cortex-a53",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/mt7622/openwrt-25.12.6-mediatek-mt7622"
+  },
+  {
+   "release": "25.12.6",
+   "target": "mediatek/mt7622",
+   "profile": "elecom_wrc-2533gent",
+   "image": "openwrt-25.12.6-mediatek-mt7622-elecom_wrc-2533gent-squashfs-sysupgrade.bin",
+   "sha256": "23706a615ad550ab8946aeaa5634deaaac79aeba82f5961dc4e388d20c6ecd8f",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/mt7622/openwrt-25.12.6-mediatek-mt7622-elecom_wrc-2533gent-squashfs-sysupgrade.bin",
+   "arch": "aarch64_cortex-a53",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/mt7622/openwrt-25.12.6-mediatek-mt7622"
+  },
+  {
+   "release": "25.12.6",
+   "target": "mediatek/mt7622",
+   "profile": "mediatek_mt7622-rfb1",
+   "image": "openwrt-25.12.6-mediatek-mt7622-mediatek_mt7622-rfb1-squashfs-sysupgrade.bin",
+   "sha256": "2775665040b09c4477cecd8279d5b6850c83a1a5f58e4fd60e4b39f74c20b1c5",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/mt7622/openwrt-25.12.6-mediatek-mt7622-mediatek_mt7622-rfb1-squashfs-sysupgrade.bin",
+   "arch": "aarch64_cortex-a53",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/mediatek/mt7622/openwrt-25.12.6-mediatek-mt7622"
+  },
+  {
+   "release": "25.12.6",
+   "target": "rockchip/armv8",
+   "profile": "friendlyarm_nanopi-r3s",
+   "image": "openwrt-25.12.6-rockchip-armv8-friendlyarm_nanopi-r3s-squashfs-sysupgrade.img.gz",
+   "sha256": "7e0363f3736b39aac85c42febb5022ed4b795b06e341a123a76d8e5174e81f01",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/openwrt-25.12.6-rockchip-armv8-friendlyarm_nanopi-r3s-squashfs-sysupgrade.img.gz",
+   "arch": "aarch64_generic",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/openwrt-25.12.6-rockchip-armv8"
+  },
+  {
+   "release": "25.12.6",
+   "target": "rockchip/armv8",
+   "profile": "friendlyarm_nanopc-t6",
+   "image": "openwrt-25.12.6-rockchip-armv8-friendlyarm_nanopc-t6-squashfs-sysupgrade.img.gz",
+   "sha256": "7365f9645ae62fa34b254adad73f6780da650e6774ef0280903be612c212fbf7",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/openwrt-25.12.6-rockchip-armv8-friendlyarm_nanopc-t6-squashfs-sysupgrade.img.gz",
+   "arch": "aarch64_generic",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/openwrt-25.12.6-rockchip-armv8"
+  },
+  {
+   "release": "25.12.6",
+   "target": "rockchip/armv8",
+   "profile": "friendlyarm_nanopi-r5c",
+   "image": "openwrt-25.12.6-rockchip-armv8-friendlyarm_nanopi-r5c-squashfs-sysupgrade.img.gz",
+   "sha256": "79498ff6ff621c94eddfceaf45f4328156059e748346c754cea21aa89232c9c5",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/openwrt-25.12.6-rockchip-armv8-friendlyarm_nanopi-r5c-squashfs-sysupgrade.img.gz",
+   "arch": "aarch64_generic",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/openwrt-25.12.6-rockchip-armv8"
+  },
+  {
+   "release": "25.12.6",
+   "target": "bcm27xx/bcm2711",
+   "profile": "rpi-4",
+   "image": "openwrt-25.12.6-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz",
+   "sha256": "8a4089d465aecbc796437b3603c49b484cff0ab4c6c5937622bf83f05d82ee81",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/openwrt-25.12.6-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz",
+   "arch": "aarch64_cortex-a72",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/openwrt-25.12.6-bcm27xx-bcm2711"
+  },
+  {
+   "release": "25.12.6",
+   "target": "x86/64",
+   "profile": "generic",
+   "image": "openwrt-25.12.6-x86-64-generic-squashfs-combined.img.gz",
+   "sha256": "56cf27d6f76aa582eea4c5ea18bc5f76065df48e87bf3d84e1dec82ab7f7ead4",
+   "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/openwrt-25.12.6-x86-64-generic-squashfs-combined.img.gz",
+   "arch": "x86_64",
+   "base": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/openwrt-25.12.6-x86-64"
+  }
+ ]
+}
